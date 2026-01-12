@@ -1,0 +1,52 @@
+body {
+    background: #eee;
+}
+
+/* Contenedor */
+.container {
+    display: flex;
+    gap: 20px;
+    padding: 40px;
+}
+
+/* Ficha */
+.domino {
+    width: 90px;
+    height: 160px;
+    background: white;
+    border-radius: 12px;
+    border: 2px solid #aaa;
+    display: flex;
+    flex-direction: column;
+}
+
+/* Mitades */
+.half {
+    flex: 1;
+    position: relative;
+}
+
+/* Línea divisoria */
+.divider {
+    height: 2px;
+    background: #999;
+    margin: 0 10px;
+}
+
+/* Puntos */
+.dot {
+    width: 14px;
+    height: 14px;
+    background: black;
+    border-radius: 50%;
+    position: absolute;
+}
+
+/* Posiciones */
+.tl { top: 18px; left: 18px; }
+.tr { top: 18px; right: 18px; }
+.ml { top: 50%; left: 18px; transform: translateY(-50%); }
+.mr { top: 50%; right: 18px; transform: translateY(-50%); }
+.bl { bottom: 18px; left: 18px; }
+.br { bottom: 18px; right: 18px; }
+.center { top: 50%; left: 50%; transform: translate(-50%, -50%); }
